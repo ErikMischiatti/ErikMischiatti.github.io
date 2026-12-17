@@ -8,7 +8,7 @@
   .open__text { grid-area: text; align-self: start; }
   .open__about { grid-area: about; }
   .open__list { grid-area: list; align-self: end; }
-  .open h1 { font-size: var(--t-display); font-weight: 720; font-stretch: var(--w-display); line-height: 1.03; letter-spacing: -0.02em; text-wrap: balance; max-width: 21ch; }
+  .open h1 { overflow-wrap: anywhere; font-size: var(--t-display); font-weight: 720; font-stretch: var(--w-display); line-height: 1.03; letter-spacing: -0.02em; text-wrap: balance; max-width: 21ch; }
   .open__lede { margin-top: var(--s3); font-size: var(--t-lede); color: var(--ink-2); max-width: 42ch; line-height: 1.5; }
   .open__role { margin-top: var(--s3); font-size: var(--t-small); line-height: 1.45; max-width: 46ch; }
   .open__role b { display: block; font-weight: 650; font-size: var(--t-body); }
@@ -85,7 +85,8 @@
 
   /* Experience and education. Logo size and spacing: --logo-size, --logo-gap. */
   .cv { --logo-size: 52px; --logo-gap: 8px; padding-bottom: var(--s6); row-gap: var(--s5); }
-  .cv__col { grid-column: span 6; }
+  .cv__col { grid-column: 1 / -1; }
+  .cv-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); }
   .cv-entry { display: grid; grid-template-columns: calc(var(--logo-size) * 2 + var(--logo-gap)) minmax(0, 1fr); gap: var(--s3); padding-block: var(--s3); border-bottom: 1px solid var(--rule); }
   .cv-entry__logos { display: flex; gap: var(--logo-gap); align-items: flex-start; }
   .cv-entry__logos img { width: var(--logo-size); height: var(--logo-size); object-fit: contain; }
@@ -132,12 +133,13 @@
     .unit__what { max-width: none; }
     .unit--media-start .unit__media img { height: clamp(260px, 52vw, 420px); }
     .unit--secondary .unit__media img { height: clamp(160px, 30vw, 240px); }
-    .closing__col, .cv__col { grid-column: 1 / -1; }
+    .cv-list { grid-template-columns: 1fr; }
+    .closing__col { grid-column: 1 / -1; }
   }
 
   @media (max-width: 600px) {
     .cv { --logo-size: 42px; }
-    .skills__grid { grid-template-columns: 1fr 1fr; gap: var(--s3) var(--gutter); }
+    .skills__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); overflow-wrap: anywhere; gap: var(--s3) var(--gutter); }
     .open { padding-block: var(--s3) var(--s4); row-gap: var(--s3); }
     .open__lede { font-size: var(--t-item); margin-top: var(--s2); }
     .open__about { font-size: var(--t-body); line-height: 1.5; }  /* phones: the About text one step smaller than the lede */

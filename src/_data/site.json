@@ -2,12 +2,13 @@
   "name": "Erik Mischiatti",
   "url": "https://erikmischiatti.com",
   "lang": "en",
-  "description": "Mechatronics engineer working across robotics, autonomous systems and system integration.",
-  "statement": "Mechatronics engineer working across robotics, autonomous systems and system integration.",
-  "lede": "I build and test robot systems that connect embedded hardware, perception, control and autonomous decision logic for real-world prototypes.",
+  "description": "Erik Mischiatti, Field Service Engineer at DroneShield in Amsterdam, Netherlands. Robotics, autonomous systems, system integration and real-world technology deployment.",
+  "statement": "Mechatronics & Systems Engineering",
+  "lede": "Robotics, autonomous systems, system integration and real-world technology deployment.",
   "role": {
-    "title": "Test Engineer",
-    "org": "MRS Group, FEE CTU in Prague"
+    "title": "Field Service Engineer",
+    "org": "DroneShield",
+    "location": "Amsterdam, Netherlands"
   },
   "nav": [
     {
@@ -15,20 +16,20 @@
       "href": "/#work"
     },
     {
-      "label": "Index",
-      "href": "/#index"
-    },
-    {
       "label": "Experience",
       "href": "/#experience"
     },
     {
-      "label": "Education",
-      "href": "/#education"
-    },
-    {
       "label": "Skills",
       "href": "/#skills"
+    },
+    {
+      "label": "Index",
+      "href": "/#index"
+    },
+    {
+      "label": "Education",
+      "href": "/#education"
     },
     {
       "label": "Contact",

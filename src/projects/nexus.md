@@ -25,7 +25,7 @@ facts:
   - { term: Stack, value: "TypeScript, Node.js 20, React 19, Vite, Zustand, Vitest", wide: true }
   - { term: Design scope, value: "Robot-agnostic adapters, capability model and middleware independence (ROS / ROS&nbsp;2, MQTT, MAVLink), planned", wide: true }
 featured:
-  order: 2
+  order: 1
   tier: text-led
   layout: text-led
   selectedName: NEXUS

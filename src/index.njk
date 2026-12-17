@@ -7,10 +7,11 @@ isHome: true
   <div class="open__text">
     <h1 id="open-title">{{ site.statement }}</h1>
     <p class="open__lede">{{ site.lede }}</p>
-    <p class="open__role"><b>{{ site.role.title }}</b>{{ site.role.org }}</p>
+    <p class="open__role"><b>{{ site.role.title }} at {{ site.role.org }}</b>{{ site.role.location }}</p>
   </div>
 
   <div id="about" class="open__about">
+    <h2 class="vh">About Me</h2>
     <p class="open__hi">{{ about.greeting }}</p>
     {%- for para in about.paragraphs %}
     <p>{{ para }}</p>
@@ -36,22 +37,12 @@ isHome: true
   {%- endeach %}
 </section>
 
-{% include "partials/evidence-index.njk" %}
-
-<section id="experience" class="cv wrap grid" aria-label="Experience and education">
+<section id="experience" class="cv wrap grid" aria-label="Professional Experience">
   <div class="cv__col">
     <span id="record" aria-hidden="true"></span>
-    <div class="sec-head"><h2>Experience</h2></div>
+    <div class="sec-head"><h2>Professional Experience</h2></div>
     <ol class="cv-list">
       {%- asyncEach e in record.experience %}
-      {% include "partials/cv-entry.njk" %}
-      {%- endeach %}
-    </ol>
-  </div>
-  <div id="education" class="cv__col">
-    <div class="sec-head"><h2>Education</h2></div>
-    <ol class="cv-list">
-      {%- asyncEach e in record.education %}
       {% include "partials/cv-entry.njk" %}
       {%- endeach %}
     </ol>
@@ -59,7 +50,7 @@ isHome: true
 </section>
 
 <section id="skills" class="skills wrap" aria-labelledby="skills-title">
-  <div class="sec-head"><h2 id="skills-title">Skills and expertise</h2></div>
+  <div class="sec-head"><h2 id="skills-title">Skills &amp; Expertise</h2></div>
   <div class="skills__grid">
     {%- for g in skills.groups %}
     <div class="skills__group">
@@ -70,9 +61,22 @@ isHome: true
   </div>
 </section>
 
+{% include "partials/evidence-index.njk" %}
+
+<section class="cv wrap grid" aria-label="Education">
+  <div id="education" class="cv__col">
+    <div class="sec-head"><h2>Education</h2></div>
+    <ol class="cv-list">
+      {%- asyncEach e in record.education %}
+      {% include "partials/cv-entry.njk" %}
+      {%- endeach %}
+    </ol>
+  </div>
+</section>
+
 <section class="closing wrap grid" aria-label="Publication and contact">
   <div class="closing__col">
-    <div class="sec-head"><h2>Publication and recognition</h2></div>
+    <div class="sec-head"><h2>Publications &amp; Recognition</h2></div>
     {%- for c in publications.papers %}
     <p class="cite">{% for a in c.authors %}{% if a == c.self %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{{ ", " if not loop.last else ". " }}{% endfor %}<cite>{{ c.title }}.</cite> {{ c.venue }}, pp. {{ c.pages }}. <a href="https://doi.org/{{ c.doi }}">doi:{{ c.doi }}</a></p>
     {%- endfor %}
@@ -81,7 +85,7 @@ isHome: true
     {%- endfor %}
   </div>
   <div id="contact" class="closing__col">
-    <div class="sec-head"><h2>Contact</h2></div>
+    <div class="sec-head"><h2>Contact &amp; CV</h2></div>
     <ul class="links">
       <li><a class="mail" href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a></li>
       {%- for l in site.contact.links %}

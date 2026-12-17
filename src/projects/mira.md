@@ -22,7 +22,7 @@ facts:
   - { term: Status, value: "Active desktop embodied-assistant prototype; notch interface in development", wide: true }
   - { term: Stack, value: "Python 3.12, PySide6 / Qt 6, pytest, GitHub Actions; optional local LLM through Ollama. Development branches: OpenCV (camera capture), sherpa-onnx and Silero VAD (voice activation)", wide: true }
 featured:
-  order: 1
+  order: 2
   tier: primary
   layout: media-end
   selectedName: M.I.R.A.

@@ -1,9 +1,10 @@
 {
-  "_comment": "Homepage introduction, next to the title. Text of the original portfolio's About section. One string per paragraph.",
+  "_comment": "Homepage biography, one paragraph per string.",
   "greeting": "Hi! I'm Erik,",
   "paragraphs": [
-    "Mechatronics Engineer with a strong passion for robotics, automation, and intelligent systems. I hold a Master's degree in Mechatronics Engineering, majoring in robotics and electronics. My work mainly revolves around learning from demonstration, modular robot design, and autonomous task execution, especially in real-world, uncertain scenarios.",
-    "Alongside my academic path, I've gained experience in UWB-based drone communication, embedded systems, and CAD/PCB design. I love working at the intersection of hardware and software to build robust, adaptive technologies.",
-    "Beyond my technical interests, I enjoy sports like running and swimming, as well as analog photography. Originally from Italy, I'm currently living in Prague, where I work, and actively exploring new opportunities to develop both professionally and personally."
+    "I'm a Mechatronics Engineer with a background in robotics, autonomous systems and hardware–software integration. I hold an M.Sc. in Mechatronics Engineering from the University of Trento, specializing in robotics and electronics, and completed my master's thesis at TU Wien.",
+    "After working as a Test Engineer on autonomous counter-drone technologies at the Czech Technical University in Prague, I joined DroneShield as a Field Service Engineer, based in Amsterdam. My current role focuses on system integration, field deployment, technical troubleshooting and customer-facing engineering.",
+    "I'm particularly interested in bridging the gap between engineering development and real-world applications, combining technical problem-solving with a system-level perspective. Alongside my professional work, I develop independent projects exploring robotics software architectures, intelligent agents and human–machine interaction.",
+    "Originally from Verona, Italy, I'm currently based in Amsterdam. Outside of engineering, I enjoy analogue photography, running, techno music and cooking."
   ]
 }

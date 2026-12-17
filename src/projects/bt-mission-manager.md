@@ -14,11 +14,11 @@ layout: layouts/project.njk
 status: Active integration
 summary: "ROS&nbsp;1 / C++ mission orchestration and runtime safety supervision for an autonomous UAV, built on modular Behavior Trees."
 contribution:
-  lead: "Develop and test BehaviorTree.CPP logic for preflight, takeoff, pre-intercept, interceptor, post-intercept, landing, and finalization phases."
+  lead: "Developed and tested BehaviorTree.CPP logic for preflight, takeoff, pre-intercept, interceptor, post-intercept, landing, and finalization phases."
 index:
   name: BT Mission Manager
   context: "EAGLE.ONE, FEE CTU in Prague"
-  period: "2025–"
+  period: "Contributed 2025–26"
 evidence: { hardware: none, field: none, experimental: none, simulation: doc, publication: none, software: doc }
 facts:
   - { term: Project, value: EAGLE mission orchestration, wide: true }
@@ -35,10 +35,10 @@ featured:
   selectedSummary: Software, simulation
   meta:
     - { text: "EAGLE.ONE, FEE CTU in Prague, with Fly4Future" }
-    - { text: "Active integration, since Oct 2025" }
+    - { text: "My contribution: Oct 2025 – Nov 2026" }
   what: "ROS&nbsp;1 mission-level supervisor for an interceptor UAV, built around modular BehaviorTree.CPP pipelines, mission-state reporting, service-gated runtime control, external target guidance, and ground-station/MQTT integration."
   builtWith: "ROS&nbsp;1 Noetic, C++, BehaviorTree.CPP, MRS UAV System, Gazebo simulation, GoogleTest"
-  contribution: "Develop and test BehaviorTree.CPP logic for preflight, takeoff, pre-intercept, interceptor, post-intercept, landing, and finalization phases. (CV)"
+  contribution: "Developed and tested BehaviorTree.CPP logic for preflight, takeoff, pre-intercept, interceptor, post-intercept, landing, and finalization phases. (CV)"
   evidenceWords: "Software implementation, simulation."
   evidenceText: "Verification is layered. Simulation and software tests deliberately distinguish what is verified in software from what requires physical flight validation."
   caseLabel: Mission Manager case study

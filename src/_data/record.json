@@ -1,10 +1,17 @@
 {
-  "_comment": "Homepage Experience and Education. Newest first. Each entry: when, title, org, optional detail, optional logos (image paths, usually under pics/; size set by --logo-size in src/_includes/css/30-home.css). An entry without logos shows its initials instead. Only information already published on the previous homepage.",
+  "_comment": "Homepage Experience and Education. Newest first. Each entry: when, title, org, optional detail, optional logos (image paths, usually under pics/; size set by --logo-size in src/_includes/css/30-home.css). An entry without logos shows its initials instead.",
   "experience": [
     {
-      "when": "Oct 2025 – present",
+      "when": "Dec 2026 – present",
+      "title": "Field Service Engineer",
+      "org": "DroneShield, Amsterdam, Netherlands",
+      "detail": "Working at the intersection of system integration, field operations and technical solutions, supporting the deployment and operation of counter-UAS technologies in real-world environments.",
+      "logos": ["pics/DroneShield-Logo-Shield-Color.png"]
+    },
+    {
+      "when": "Oct 2025 – Nov 2026",
       "title": "Test Engineer",
-      "org": "MRS Group, FEE CTU in Prague",
+      "org": "MRS Group, Faculty of Electrical Engineering, Czech Technical University in Prague",
       "detail": "EAGLE.ONE drone-hunting system, in collaboration with Fly4Future s.r.o.",
       "logos": ["pics/MRS_logo.png", "pics/eagle_one_anti_drone_logo.png"]
     }

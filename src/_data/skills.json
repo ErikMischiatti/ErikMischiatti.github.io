@@ -1,11 +1,59 @@
 {
-  "_comment": "Homepage Skills and expertise. Groups and items appear in this order. Source: the Skills section of the previous public homepage.",
+  "_comment": "Homepage skills grouped by engineering capability.",
   "groups": [
-    { "title": "Robotics and autonomy", "items": ["ROS", "Behavior Trees (BehaviorTree.CPP)", "Gazebo simulation", "Control, perception and planning integration"] },
-    { "title": "Perception and learning", "items": ["Learning from Demonstration", "OpenCV", "Object detection", "Pose estimation"] },
-    { "title": "Embedded systems", "items": ["STM32", "Arduino", "UART, SPI, I²C", "UWB modules, sensors, motor drivers"] },
-    { "title": "CAD and PCB design", "items": ["SolidWorks", "Fusion 360", "Onshape", "EasyEDA"] },
-    { "title": "Software", "items": ["Python", "C++", "MATLAB", "Processing"] },
-    { "title": "Tools and deployment", "items": ["Linux", "Git (GitHub, GitLab)", "Docker, Apptainer", "ROS build systems"] }
+    {
+      "title": "Robotics & Autonomous Systems",
+      "items": [
+        "ROS and BehaviorTree.CPP",
+        "Learning from Demonstration",
+        "OpenCV, object detection and pose estimation",
+        "Control, perception and planning"
+      ]
+    },
+    {
+      "title": "System Integration",
+      "items": [
+        "Hardware–software integration",
+        "Control and perception integration",
+        "UART, SPI and I²C interfaces",
+        "Sensor and motor driver integration"
+      ]
+    },
+    {
+      "title": "Testing & Validation",
+      "items": [
+        "Gazebo simulation",
+        "Behavior Tree testing",
+        "UAV system testing",
+        "Integration troubleshooting"
+      ]
+    },
+    {
+      "title": "Field Engineering & Deployment",
+      "items": [
+        "System deployment",
+        "Field operations",
+        "Technical troubleshooting",
+        "Customer-facing engineering"
+      ]
+    },
+    {
+      "title": "Electronics & Hardware",
+      "items": [
+        "STM32 and Arduino",
+        "UWB modules, sensors and motor drivers",
+        "SolidWorks, Fusion 360 and Onshape",
+        "PCB design with EasyEDA"
+      ]
+    },
+    {
+      "title": "Software Engineering & Infrastructure",
+      "items": [
+        "Python, C++, MATLAB and Processing",
+        "Linux and ROS build systems",
+        "Git, GitHub and GitLab",
+        "Docker and Apptainer"
+      ]
+    }
   ]
 }
